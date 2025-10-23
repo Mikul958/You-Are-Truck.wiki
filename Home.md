@@ -1,2 +1,2 @@
-### **WE ARE TRUCK!** by M&N
+### **You Are Truck** by M&N
 Created by Michael Pikula and Nolan Lamb
